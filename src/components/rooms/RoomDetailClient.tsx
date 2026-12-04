@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Check, Users, Maximize2, BedDouble, ArrowRight } from "lucide-react";
@@ -16,6 +16,8 @@ export function RoomDetailClient({ room }: { room: RoomCategory }) {
   const router = useRouter();
   const { search, setSearch, setSelectedRoomSlug } = useBookingStore();
   const [activeImage, setActiveImage] = useState(0);
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
   const today = getTodayISO();
 
   const availability = checkRoomAvailability(
@@ -290,7 +292,9 @@ export function RoomDetailClient({ room }: { room: RoomCategory }) {
 
             {/* Availability Status */}
             <div className="p-3 bg-[#052D2F] rounded-sm text-xs">
-              {availability.available ? (
+              {!mounted ? (
+                <span className="text-[#E8D9B9]">Checking availability...</span>
+              ) : availability.available ? (
                 <span className="text-[#E8D9B9]">
                   {availability.availableUnits} unit
                   {availability.availableUnits > 1 ? "s" : ""} available for{" "}
@@ -306,11 +310,16 @@ export function RoomDetailClient({ room }: { room: RoomCategory }) {
             <div className="space-y-2 text-sm border-t border-white/10 pt-4">
               <div className="flex justify-between text-[#F7F5EE]/80">
                 <span>
-                  Accommodation ({pricing.nights} nights × {pricing.roomQuantity})
+                  Accommodation ({mounted ? pricing.nights : "—"} nights ×{" "}
+                  {mounted ? pricing.roomQuantity : "—"})
                 </span>
-                <span>{formatUsdFromCents(pricing.accommodationSubtotalCents)}</span>
+                <span>
+                  {mounted
+                    ? formatUsdFromCents(pricing.accommodationSubtotalCents)
+                    : "—"}
+                </span>
               </div>
-              {pricing.discountCents > 0 && (
+              {mounted && pricing.discountCents > 0 && (
                 <div className="flex justify-between text-[#E8D9B9]">
                   <span>{pricing.discountLabel}</span>
                   <span>-{formatUsdFromCents(pricing.discountCents)}</span>
@@ -318,11 +327,17 @@ export function RoomDetailClient({ room }: { room: RoomCategory }) {
               )}
               <div className="flex justify-between text-[#F7F5EE]/80">
                 <span>Illustrative Taxes &amp; Fees (12%)</span>
-                <span>{formatUsdFromCents(pricing.taxesAndFeesCents)}</span>
+                <span>
+                  {mounted
+                    ? formatUsdFromCents(pricing.taxesAndFeesCents)
+                    : "—"}
+                </span>
               </div>
               <div className="flex justify-between font-serif text-xl text-white pt-2 border-t border-white/10">
                 <span>Estimated Total</span>
-                <span>{formatUsdFromCents(pricing.totalCents)}</span>
+                <span>
+                  {mounted ? formatUsdFromCents(pricing.totalCents) : "—"}
+                </span>
               </div>
             </div>
 
