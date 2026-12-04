@@ -12,7 +12,7 @@ export const SPECIAL_OFFERS: SpecialOffer[] = [
       "Linger a little longer by the sea. Stays of five nights or more automatically receive an illustrative 10% reduction on nightly accommodation rates in our reservation calculator.",
     discountPercent: 10,
     minNights: 5,
-    image: "/images/offers/extended-escape.webp",
+    image: "/images/offers/extended-escape.jpg",
     inclusions: [
       "10% illustrative savings on stays of 5+ nights",
       "Daily oceanfront breakfast",
@@ -34,7 +34,7 @@ export const SPECIAL_OFFERS: SpecialOffer[] = [
       "Designed for two, pairing your choice of suite or villa with a candlelit private dining credit and romantic arrival arrangement.",
     packageBonusCents: 6000,
     minNights: 2,
-    image: "/images/offers/honeymoon-campaign.webp",
+    image: "/images/offers/honeymoon-campaign.jpg",
     inclusions: [
       "Romantic floral & botanical arrival",
       "$60 illustrative dining credit",
@@ -56,7 +56,7 @@ export const SPECIAL_OFFERS: SpecialOffer[] = [
       "Pair your stay with our Sereva Signature Ritual and daily morning yoga overlooking the ocean.",
     packageBonusCents: 7500,
     minNights: 3,
-    image: "/images/offers/wellness-retreat.webp",
+    image: "/images/offers/wellness-retreat.jpg",
     inclusions: [
       "$75 illustrative spa ritual credit",
       "Daily oceanfront yoga",

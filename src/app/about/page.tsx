@@ -27,7 +27,7 @@ export default function AboutPage() {
         <div className="sereva-container grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 aspect-[16/10] overflow-hidden rounded-sm">
             <ResortImage
-              src="/images/resort/main-exterior.webp"
+              src="/images/resort/main-exterior.jpg"
               alt="SEREVA main resort exterior"
               tone="teal"
               className="w-full h-full object-cover"

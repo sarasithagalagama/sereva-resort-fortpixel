@@ -40,22 +40,22 @@ export const ROOMS: RoomCategory[] = [
     minStayNights: 1,
     images: [
       {
-        src: "/images/rooms/deluxe-garden/main.webp",
+        src: "/images/rooms/deluxe-garden/main.jpg",
         alt: "Deluxe Garden Room main bedroom with king bed and warm timber details",
         caption: "King-size bedroom opening to tropical gardens",
       },
       {
-        src: "/images/rooms/deluxe-garden/angle-2.webp",
+        src: "/images/rooms/deluxe-garden/angle-2.jpg",
         alt: "Deluxe Garden Room seating corner and natural linen textures",
         caption: "Soft linen lounge and warm ambient lighting",
       },
       {
-        src: "/images/rooms/deluxe-garden/bathroom.webp",
+        src: "/images/rooms/deluxe-garden/bathroom.jpg",
         alt: "Deluxe Garden Room natural stone bathroom with rain shower",
         caption: "Natural stone rain shower and double vanity",
       },
       {
-        src: "/images/rooms/deluxe-garden/terrace.webp",
+        src: "/images/rooms/deluxe-garden/terrace.jpg",
         alt: "Deluxe Garden Room private garden terrace with lounge chairs",
         caption: "Private garden terrace surrounded by palms",
       },
@@ -117,22 +117,22 @@ export const ROOMS: RoomCategory[] = [
     minStayNights: 1,
     images: [
       {
-        src: "/images/rooms/ocean-suite/main.webp",
+        src: "/images/rooms/ocean-suite/main.jpg",
         alt: "Ocean View Suite bedroom overlooking the sea",
         caption: "King-size suite with panoramic ocean horizon",
       },
       {
-        src: "/images/rooms/ocean-suite/angle-2.webp",
+        src: "/images/rooms/ocean-suite/angle-2.jpg",
         alt: "Ocean View Suite living area with coastal timber furniture",
         caption: "Sunlit sitting area and writing desk",
       },
       {
-        src: "/images/rooms/ocean-suite/bathroom.webp",
+        src: "/images/rooms/ocean-suite/bathroom.jpg",
         alt: "Ocean View Suite bathroom with freestanding soaking tub",
         caption: "Freestanding stone soaking tub",
       },
       {
-        src: "/images/rooms/ocean-suite/balcony.webp",
+        src: "/images/rooms/ocean-suite/balcony.jpg",
         alt: "Ocean View Suite private balcony at golden hour",
         caption: "Ocean-facing balcony with daybed",
       },
@@ -188,22 +188,22 @@ export const ROOMS: RoomCategory[] = [
     minStayNights: 2,
     images: [
       {
-        src: "/images/rooms/pool-villa/main.webp",
+        src: "/images/rooms/pool-villa/main.jpg",
         alt: "Private Pool Villa bedroom opening onto private infinity pool",
         caption: "Seamless indoor-outdoor villa bedroom",
       },
       {
-        src: "/images/rooms/pool-villa/pool.webp",
+        src: "/images/rooms/pool-villa/pool.jpg",
         alt: "Private Pool Villa infinity pool at sunset",
         caption: "Private infinity pool and timber sun deck",
       },
       {
-        src: "/images/rooms/pool-villa/bathroom.webp",
+        src: "/images/rooms/pool-villa/bathroom.jpg",
         alt: "Private Pool Villa indoor-outdoor stone bathroom",
         caption: "Garden-view soaking tub and outdoor shower",
       },
       {
-        src: "/images/rooms/pool-villa/terrace.webp",
+        src: "/images/rooms/pool-villa/terrace.jpg",
         alt: "Private Pool Villa shaded outdoor living pavilion",
         caption: "Shaded outdoor lounge and dining pavilion",
       },
@@ -259,22 +259,22 @@ export const ROOMS: RoomCategory[] = [
     minStayNights: 2,
     images: [
       {
-        src: "/images/rooms/family-residence/main.webp",
+        src: "/images/rooms/family-residence/main.jpg",
         alt: "Family Residence primary bedroom with warm coastal wood",
         caption: "Primary king bedroom",
       },
       {
-        src: "/images/rooms/family-residence/living.webp",
+        src: "/images/rooms/family-residence/living.jpg",
         alt: "Family Residence separate living area with natural light",
         caption: "Central family living and dining space",
       },
       {
-        src: "/images/rooms/family-residence/bathroom.webp",
+        src: "/images/rooms/family-residence/bathroom.jpg",
         alt: "Family Residence spacious stone bathroom",
         caption: "Dual-vanity family bathroom",
       },
       {
-        src: "/images/rooms/family-residence/terrace.webp",
+        src: "/images/rooms/family-residence/terrace.jpg",
         alt: "Family Residence garden terrace",
         caption: "Expansive ground-level garden terrace",
       },
@@ -329,17 +329,17 @@ export const ROOMS: RoomCategory[] = [
     minStayNights: 2,
     images: [
       {
-        src: "/images/rooms/honeymoon/main.webp",
+        src: "/images/rooms/honeymoon/main.jpg",
         alt: "Honeymoon Retreat bedroom with romantic linen canopy",
         caption: "King-size retreat overlooking the ocean",
       },
       {
-        src: "/images/rooms/honeymoon/terrace.webp",
+        src: "/images/rooms/honeymoon/terrace.jpg",
         alt: "Honeymoon Retreat private sunset terrace",
         caption: "Private terrace configured for sunset dining",
       },
       {
-        src: "/images/rooms/honeymoon/bathroom.webp",
+        src: "/images/rooms/honeymoon/bathroom.jpg",
         alt: "Honeymoon Retreat stone soaking tub",
         caption: "Deep soaking tub with ocean breeze",
       },
@@ -394,22 +394,22 @@ export const ROOMS: RoomCategory[] = [
     minStayNights: 3,
     images: [
       {
-        src: "/images/rooms/sereva-residence/main.webp",
+        src: "/images/rooms/sereva-residence/main.jpg",
         alt: "The Sereva Residence primary oceanfront bedroom",
         caption: "Primary oceanfront master suite",
       },
       {
-        src: "/images/rooms/sereva-residence/pool.webp",
+        src: "/images/rooms/sereva-residence/pool.jpg",
         alt: "The Sereva Residence private infinity pool overlooking the sea",
         caption: "Private oceanfront infinity pool",
       },
       {
-        src: "/images/rooms/sereva-residence/living.webp",
+        src: "/images/rooms/sereva-residence/living.jpg",
         alt: "The Sereva Residence expansive ocean-facing living room",
         caption: "Expansive oceanfront living & dining salon",
       },
       {
-        src: "/images/rooms/sereva-residence/bathroom.webp",
+        src: "/images/rooms/sereva-residence/bathroom.jpg",
         alt: "The Sereva Residence master stone bathroom",
         caption: "Master stone bath pavilion",
       },

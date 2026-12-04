@@ -40,7 +40,7 @@ export function FloatingSearchBar({ variant = "hero" }: FloatingSearchBarProps) 
     <form
       onSubmit={handleSubmit}
       aria-label="Room availability search"
-      className={`w-full bg-[#073C3D] border border-[#D5B373]/30 shadow-2xl rounded-sm p-4 md:p-5 ${
+      className={`w-full bg-[#073C3D] border border-[#D5B373]/40 shadow-2xl rounded-sm p-4 md:p-6 ${
         variant === "hero" ? "max-w-6xl mx-auto" : ""
       }`}
     >
@@ -49,9 +49,9 @@ export function FloatingSearchBar({ variant = "hero" }: FloatingSearchBarProps) 
         <div className="col-span-1">
           <label
             htmlFor="search-checkin"
-            className="flex items-center gap-1.5 text-[11px] uppercase tracking-[0.18em] text-[#E8D9B9] mb-1.5 font-medium"
+            className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#E8D9B9] mb-1.5 md:mb-2 font-semibold"
           >
-            <Calendar className="w-3.5 h-3.5 text-[#D5B373]" />
+            <Calendar className="w-4 h-4 text-[#D5B373]" />
             Check-in
           </label>
           <input
@@ -60,7 +60,7 @@ export function FloatingSearchBar({ variant = "hero" }: FloatingSearchBarProps) 
             min={today}
             value={search.checkIn}
             onChange={(e) => handleCheckInChange(e.target.value)}
-            className="w-full bg-[#052D2F] border border-white/15 rounded-sm px-3 py-2.5 text-sm text-white focus:outline-none focus:border-[#D5B373]"
+            className="booking-date-input w-full min-h-[44px] bg-[#052D2F] border border-white/25 rounded-sm px-3 py-2.5 md:py-3 text-sm text-white focus:outline-none focus:border-[#D5B373]"
           />
         </div>
 
@@ -68,9 +68,9 @@ export function FloatingSearchBar({ variant = "hero" }: FloatingSearchBarProps) 
         <div className="col-span-1">
           <label
             htmlFor="search-checkout"
-            className="flex items-center gap-1.5 text-[11px] uppercase tracking-[0.18em] text-[#E8D9B9] mb-1.5 font-medium"
+            className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#E8D9B9] mb-1.5 md:mb-2 font-semibold"
           >
-            <Calendar className="w-3.5 h-3.5 text-[#D5B373]" />
+            <Calendar className="w-4 h-4 text-[#D5B373]" />
             Check-out
           </label>
           <input
@@ -79,7 +79,7 @@ export function FloatingSearchBar({ variant = "hero" }: FloatingSearchBarProps) 
             min={addDaysISO(search.checkIn, 1)}
             value={search.checkOut}
             onChange={(e) => handleCheckOutChange(e.target.value)}
-            className="w-full bg-[#052D2F] border border-white/15 rounded-sm px-3 py-2.5 text-sm text-white focus:outline-none focus:border-[#D5B373]"
+            className="booking-date-input w-full min-h-[44px] bg-[#052D2F] border border-white/25 rounded-sm px-3 py-2.5 md:py-3 text-sm text-white focus:outline-none focus:border-[#D5B373]"
           />
         </div>
 
@@ -87,16 +87,16 @@ export function FloatingSearchBar({ variant = "hero" }: FloatingSearchBarProps) 
         <div className="col-span-1">
           <label
             htmlFor="search-adults"
-            className="flex items-center gap-1.5 text-[11px] uppercase tracking-[0.18em] text-[#E8D9B9] mb-1.5 font-medium"
+            className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#E8D9B9] mb-2 font-semibold"
           >
-            <Users className="w-3.5 h-3.5 text-[#D5B373]" />
+            <Users className="w-4 h-4 text-[#D5B373]" />
             Adults
           </label>
           <select
             id="search-adults"
             value={search.adults}
             onChange={(e) => setSearch({ adults: Number(e.target.value) })}
-            className="w-full bg-[#052D2F] border border-white/15 rounded-sm px-3 py-2.5 text-sm text-white focus:outline-none focus:border-[#D5B373]"
+            className="w-full bg-[#052D2F] border border-white/25 rounded-sm px-3 py-3 text-sm text-white focus:outline-none focus:border-[#D5B373]"
           >
             {[1, 2, 3, 4, 5, 6].map((n) => (
               <option key={n} value={n}>
@@ -110,16 +110,16 @@ export function FloatingSearchBar({ variant = "hero" }: FloatingSearchBarProps) 
         <div className="col-span-1">
           <label
             htmlFor="search-children"
-            className="flex items-center gap-1.5 text-[11px] uppercase tracking-[0.18em] text-[#E8D9B9] mb-1.5 font-medium"
+            className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#E8D9B9] mb-2 font-semibold"
           >
-            <Users className="w-3.5 h-3.5 text-[#D5B373]" />
+            <Users className="w-4 h-4 text-[#D5B373]" />
             Children
           </label>
           <select
             id="search-children"
             value={search.children}
             onChange={(e) => setSearch({ children: Number(e.target.value) })}
-            className="w-full bg-[#052D2F] border border-white/15 rounded-sm px-3 py-2.5 text-sm text-white focus:outline-none focus:border-[#D5B373]"
+            className="w-full bg-[#052D2F] border border-white/25 rounded-sm px-3 py-3 text-sm text-white focus:outline-none focus:border-[#D5B373]"
           >
             {[0, 1, 2, 3, 4].map((n) => (
               <option key={n} value={n}>
@@ -133,16 +133,16 @@ export function FloatingSearchBar({ variant = "hero" }: FloatingSearchBarProps) 
         <div className="col-span-2 md:col-span-1">
           <label
             htmlFor="search-rooms"
-            className="flex items-center gap-1.5 text-[11px] uppercase tracking-[0.18em] text-[#E8D9B9] mb-1.5 font-medium"
+            className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#E8D9B9] mb-2 font-semibold"
           >
-            <BedDouble className="w-3.5 h-3.5 text-[#D5B373]" />
+            <BedDouble className="w-4 h-4 text-[#D5B373]" />
             Rooms
           </label>
           <select
             id="search-rooms"
             value={search.rooms}
             onChange={(e) => setSearch({ rooms: Number(e.target.value) })}
-            className="w-full bg-[#052D2F] border border-white/15 rounded-sm px-3 py-2.5 text-sm text-white focus:outline-none focus:border-[#D5B373]"
+            className="w-full bg-[#052D2F] border border-white/25 rounded-sm px-3 py-3 text-sm text-white focus:outline-none focus:border-[#D5B373]"
           >
             {[1, 2, 3].map((n) => (
               <option key={n} value={n}>
@@ -156,7 +156,7 @@ export function FloatingSearchBar({ variant = "hero" }: FloatingSearchBarProps) 
         <div className="col-span-2 md:col-span-1">
           <button
             type="submit"
-            className="w-full inline-flex items-center justify-center gap-2 bg-[#D5B373] hover:bg-[#E8D9B9] text-[#073C3D] font-semibold text-sm px-5 py-2.5 rounded-sm transition-colors cursor-pointer"
+            className="w-full inline-flex items-center justify-center gap-2 bg-[#D5B373] hover:bg-[#E8D9B9] text-[#073C3D] font-semibold text-sm px-5 py-3 rounded-sm transition-colors cursor-pointer"
           >
             <span>Check Availability</span>
             <ArrowRight className="w-4 h-4" />

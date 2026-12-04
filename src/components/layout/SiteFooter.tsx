@@ -74,7 +74,7 @@ export function SiteFooter() {
                     <li key={link.href}>
                       <Link
                         href={link.href}
-                        className="text-sm text-[#F7F5EE]/80 hover:text-[#D5B373] transition-colors"
+                        className="text-[15px] text-[#F7F5EE]/90 hover:text-[#D5B373] transition-colors"
                       >
                         {link.label}
                       </Link>
@@ -129,7 +129,7 @@ export function SiteFooter() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#F7F5EE]/70">
+        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-[#F7F5EE]/80">
           <p>
             SEREVA — Luxury Resort &amp; Spa. An independent luxury hospitality
             website concept by FortPixel.

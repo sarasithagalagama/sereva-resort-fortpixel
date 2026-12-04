@@ -12,7 +12,7 @@ export const EXPERIENCES: ResortExperience[] = [
     priceCents: 16000,
     pricingUnit: "per-stay",
     maxGuests: 2,
-    image: "/images/experiences/private-beach-dining.webp",
+    image: "/images/experiences/private-beach-dining.jpg",
     highlights: [
       "Four-course coastal menu",
       "Private shoreline table",
@@ -29,7 +29,7 @@ export const EXPERIENCES: ResortExperience[] = [
     duration: "Half Day",
     priceCents: 12000,
     pricingUnit: "per-stay",
-    image: "/images/experiences/sunset-relaxation.webp",
+    image: "/images/experiences/sunset-relaxation.jpg",
     highlights: [
       "Shaded daybed setup",
       "Artisanal picnic basket",
@@ -46,7 +46,7 @@ export const EXPERIENCES: ResortExperience[] = [
     duration: "60 Minutes",
     priceCents: 3500,
     pricingUnit: "per-person",
-    image: "/images/spa/yoga-ocean.webp",
+    image: "/images/spa/yoga-ocean.jpg",
     highlights: [
       "Open-air ocean pavilion",
       "All levels welcome",
@@ -63,7 +63,7 @@ export const EXPERIENCES: ResortExperience[] = [
     duration: "75 Minutes",
     priceCents: 2500,
     pricingUnit: "per-person",
-    image: "/images/experiences/tropical-nature.webp",
+    image: "/images/experiences/tropical-nature.jpg",
     highlights: [
       "Botanical garden tour",
       "Fresh herbal tea tasting",
@@ -80,7 +80,7 @@ export const EXPERIENCES: ResortExperience[] = [
     duration: "Full Day",
     priceCents: 9500,
     pricingUnit: "per-stay",
-    image: "/images/experiences/poolside-leisure.webp",
+    image: "/images/experiences/poolside-leisure.jpg",
     highlights: [
       "Reserved infinity-edge cabana",
       "Chilled fruit & botanicals",
@@ -98,7 +98,7 @@ export const EXPERIENCES: ResortExperience[] = [
     priceCents: 22000,
     pricingUnit: "per-stay",
     maxGuests: 2,
-    image: "/images/experiences/romantic-getaway.webp",
+    image: "/images/experiences/romantic-getaway.jpg",
     highlights: [
       "Private coastal boat",
       "Golden hour departure",

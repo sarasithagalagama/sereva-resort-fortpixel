@@ -38,6 +38,18 @@ body {
   overflow-x: hidden;
 }
 
+.booking-date-input,
+input[type="date"] {
+  color-scheme: dark;
+}
+
+.booking-date-input::-webkit-calendar-picker-indicator,
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 1;
+  filter: invert(88%) sepia(24%) saturate(520%) hue-rotate(355deg) brightness(98%) contrast(90%);
+  cursor: pointer;
+}
+
 .sereva-container {
   width: 100%;
   max-width: 1440px;

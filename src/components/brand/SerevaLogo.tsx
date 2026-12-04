@@ -52,53 +52,20 @@ export function SerevaMonogram({
 }
 
 export function SerevaLogo({
-  variant = "white",
-  showSubtitle = true,
   compact = false,
   className = "",
 }: SerevaLogoProps) {
-  const palette = {
-    white: {
-      primary: "#FFFFFF",
-      accent: "#D5B373",
-      subtitle: "#E8D9B9",
-    },
-    teal: {
-      primary: "#073C3D",
-      accent: "#073C3D",
-      subtitle: "#657370",
-    },
-    gold: {
-      primary: "#D5B373",
-      accent: "#D5B373",
-      subtitle: "#E8D9B9",
-    },
-  }[variant];
-
   return (
-    <div className={`inline-flex items-center gap-3 select-none ${className}`}>
-      <SerevaMonogram
-        className={compact ? "w-7 h-7" : "w-9 h-9"}
-        color={palette.accent}
+    <div className={`inline-flex items-center select-none ${className}`}>
+      <img
+        src="/images/brand/sereva-logo.png"
+        alt="SEREVA — Luxury Resort & Spa"
+        className={
+          compact
+            ? "w-[175px] h-auto object-contain drop-shadow-sm"
+            : "w-[175px] sm:w-[190px] md:w-[235px] h-auto object-contain drop-shadow-sm"
+        }
       />
-      <div className="flex flex-col leading-none">
-        <span
-          className={`font-serif tracking-[0.24em] font-medium ${
-            compact ? "text-lg" : "text-xl md:text-2xl"
-          }`}
-          style={{ color: palette.primary }}
-        >
-          SEREVA
-        </span>
-        {showSubtitle && (
-          <span
-            className="text-[9px] md:text-[10px] tracking-[0.28em] uppercase font-sans font-medium mt-1"
-            style={{ color: palette.subtitle }}
-          >
-            Luxury Resort &amp; Spa
-          </span>
-        )}
-      </div>
     </div>
   );
 }

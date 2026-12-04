@@ -74,7 +74,7 @@ export default function AmenitiesPage() {
         <div className="sereva-container space-y-12">
           <div className="aspect-[16/9] overflow-hidden rounded-sm">
             <ResortImage
-              src="/images/resort/infinity-pool.webp"
+              src="/images/resort/infinity-pool.jpg"
               alt="SEREVA infinity pool"
               priority
               tone="midnight"

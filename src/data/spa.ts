@@ -10,7 +10,7 @@ export const SPA_TREATMENTS: SpaTreatment[] = [
       "A 90-minute restorative ritual combining warm herbal compresses, slow rhythmic massage, and aromatic coastal oils.",
     durationMinutes: 90,
     priceCents: 19500,
-    image: "/images/spa/treatment-room.webp",
+    image: "/images/spa/treatment-room.jpg",
     highlights: [
       "Warm botanical compress",
       "Slow, rhythmic full-body massage",
@@ -26,7 +26,7 @@ export const SPA_TREATMENTS: SpaTreatment[] = [
       "Tailored pressure and warm sesame-bergamot oil designed to ease tension and invite deep rest.",
     durationMinutes: 60,
     priceCents: 14500,
-    image: "/images/spa/relaxation-lounge.webp",
+    image: "/images/spa/relaxation-lounge.jpg",
     highlights: [
       "Customized pressure",
       "Warm aromatic oils",
@@ -42,7 +42,7 @@ export const SPA_TREATMENTS: SpaTreatment[] = [
       "Gentle sea-salt exfoliation followed by a mineral-rich botanical wrap and hydrating body balm.",
     durationMinutes: 75,
     priceCents: 16500,
-    image: "/images/spa/spa-garden.webp",
+    image: "/images/spa/spa-garden.jpg",
     highlights: [
       "Fine sea-salt polish",
       "Mineral botanical wrap",
@@ -58,7 +58,7 @@ export const SPA_TREATMENTS: SpaTreatment[] = [
       "A soothing facial using marine extracts and cool stone massage to refresh sun-warmed skin.",
     durationMinutes: 60,
     priceCents: 15500,
-    image: "/images/spa/wellness-pavilion.webp",
+    image: "/images/spa/wellness-pavilion.jpg",
     highlights: [
       "Marine hydration complex",
       "Cooling stone facial massage",
@@ -74,7 +74,7 @@ export const SPA_TREATMENTS: SpaTreatment[] = [
       "Side-by-side signature massages in our private garden pavilion, followed by a warm floral bath.",
     durationMinutes: 120,
     priceCents: 34000,
-    image: "/images/spa/yoga-ocean.webp",
+    image: "/images/spa/yoga-ocean.jpg",
     highlights: [
       "Private garden spa suite",
       "Side-by-side 75-minute massage",

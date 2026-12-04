@@ -10,7 +10,7 @@ export const DINING_VENUES: DiningVenue[] = [
       "Overlooking the infinity pool and open sea, Kora celebrates seasonal coastal ingredients, wood-fired seafood, and unhurried evening dining.",
     hours: "Dinner: 6:00 PM – 10:30 PM",
     dressCode: "Resort Elegant",
-    image: "/images/dining/signature-restaurant.webp",
+    image: "/images/dining/signature-restaurant.jpg",
     highlights: [
       "Open-air oceanfront terrace",
       "Seasonal tasting & à la carte menus",
@@ -58,7 +58,7 @@ export const DINING_VENUES: DiningVenue[] = [
       "Begin each morning beside the water with warm pastries, tropical fruit, single-origin coffee, and made-to-order coastal plates.",
     hours: "Breakfast: 7:00 AM – 11:00 AM",
     dressCode: "Resort Casual",
-    image: "/images/dining/oceanfront-breakfast.webp",
+    image: "/images/dining/oceanfront-breakfast.jpg",
     highlights: [
       "Included with every stay",
       "Freshly pressed botanical juices",
@@ -91,7 +91,7 @@ export const DINING_VENUES: DiningVenue[] = [
       "Light Mediterranean-inspired lunches, chilled crudo, and botanical cocktails served beside the main infinity pool.",
     hours: "All Day: 11:00 AM – 8:00 PM",
     dressCode: "Poolside Chic",
-    image: "/images/dining/poolside-lounge.webp",
+    image: "/images/dining/poolside-lounge.jpg",
     highlights: [
       "Crafted sunset aperitifs",
       "Light coastal salads & flatbreads",
@@ -124,7 +124,7 @@ export const DINING_VENUES: DiningVenue[] = [
       "An intimate four-course dinner set on a secluded beach terrace or your private villa deck, tailored to your evening.",
     hours: "By Reservation: 6:30 PM – 10:00 PM",
     dressCode: "Resort Elegant",
-    image: "/images/dining/private-dining.webp",
+    image: "/images/dining/private-dining.jpg",
     highlights: [
       "Dedicated server & sommelier",
       "Custom four-course menu",
