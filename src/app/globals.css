@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --sereva-teal: #073c3d;
+  --sereva-midnight: #09232d;
+  --sereva-dark-teal: #052d2f;
+  --sereva-gold: #d5b373;
+  --sereva-pale-gold: #e8d9b9;
+  --sereva-ivory: #f7f5ee;
+  --sereva-white: #ffffff;
+  --sereva-text: #172b2c;
+  --sereva-muted: #657370;
+  --sereva-border: #e3e0d7;
+}
+
+@theme inline {
+  --color-teal: var(--sereva-teal);
+  --color-midnight: var(--sereva-midnight);
+  --color-dark-teal: var(--sereva-dark-teal);
+  --color-gold: var(--sereva-gold);
+  --color-pale-gold: var(--sereva-pale-gold);
+  --color-ivory: var(--sereva-ivory);
+  --color-ink: var(--sereva-text);
+  --color-muted: var(--sereva-muted);
+  --color-border-stone: var(--sereva-border);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-manrope), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--sereva-ivory);
+  color: var(--sereva-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.sereva-container {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media (min-width: 768px) {
+  .sereva-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .sereva-container {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.editorial-label {
+  font-family: var(--font-sans);
+  font-size: clamp(0.6875rem, 0.65rem + 0.15vw, 0.8125rem);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #172b2c !important;
+  }
+}

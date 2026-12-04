@@ -1,0 +1,88 @@
+import { GalleryItem } from "@/types/resort";
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  {
+    id: "g-1",
+    src: "/images/resort/main-exterior.webp",
+    alt: "SEREVA main resort exterior and timber facade",
+    caption: "Contemporary coastal architecture framed by tropical palms",
+    category: "Architecture",
+  },
+  {
+    id: "g-2",
+    src: "/images/resort/infinity-pool.webp",
+    alt: "SEREVA infinity swimming pool overlooking the ocean",
+    caption: "Main infinity pool reflecting the late afternoon sky",
+    category: "Pool & Beach",
+  },
+  {
+    id: "g-3",
+    src: "/images/rooms/pool-villa/main.webp",
+    alt: "Private Pool Villa bedroom",
+    caption: "Private Pool Villa — seamless indoor-outdoor living",
+    category: "Rooms & Suites",
+  },
+  {
+    id: "g-4",
+    src: "/images/dining/signature-restaurant.webp",
+    alt: "Kora Signature Restaurant overlooking the sea",
+    caption: "Kora — oceanfront dining at sunset",
+    category: "Dining",
+  },
+  {
+    id: "g-5",
+    src: "/images/spa/treatment-room.webp",
+    alt: "SEREVA Spa treatment pavilion",
+    caption: "Botanical spa suite with natural stone",
+    category: "Spa & Wellness",
+  },
+  {
+    id: "g-6",
+    src: "/images/experiences/private-beach-dining.webp",
+    alt: "Private candlelit beach dining",
+    caption: "Private candlelit dining along the shoreline",
+    category: "Experiences",
+  },
+  {
+    id: "g-7",
+    src: "/images/resort/evening-exterior.webp",
+    alt: "SEREVA illuminated evening exterior",
+    caption: "Warm architectural lighting at dusk",
+    category: "Architecture",
+  },
+  {
+    id: "g-8",
+    src: "/images/rooms/ocean-suite/main.webp",
+    alt: "Ocean View Suite interior",
+    caption: "Ocean View Suite — sunlit coastal horizons",
+    category: "Rooms & Suites",
+  },
+  {
+    id: "g-9",
+    src: "/images/dining/oceanfront-breakfast.webp",
+    alt: "Oceanfront breakfast table",
+    caption: "Morning Pavilion — breakfast by the water",
+    category: "Dining",
+  },
+  {
+    id: "g-10",
+    src: "/images/spa/yoga-ocean.webp",
+    alt: "Oceanfront yoga pavilion",
+    caption: "Morning yoga overlooking the sea",
+    category: "Spa & Wellness",
+  },
+  {
+    id: "g-11",
+    src: "/images/resort/oceanfront-terrace.webp",
+    alt: "Oceanfront lounge terrace",
+    caption: "Shaded oceanfront terrace",
+    category: "Pool & Beach",
+  },
+  {
+    id: "g-12",
+    src: "/images/experiences/romantic-getaway.webp",
+    alt: "Sunset coastal relaxation",
+    caption: "Golden hour along the coast",
+    category: "Experiences",
+  },
+];
